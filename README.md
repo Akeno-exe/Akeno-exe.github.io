@@ -48,7 +48,7 @@ High School Diploma
 
 
 
-Editing this homepage
+## Editing this homepage
 The content of this homepage is maintained in README.md.
 
 To propose a change:

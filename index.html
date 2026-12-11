@@ -1,0 +1,39 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YOUR EXISTING HOMEPAGE TITLE</title>
+  <meta name="description" content="YOUR EXISTING SHORT DESCRIPTION">
+
+  <link rel="icon" href="/favicon.ico?v=1" type="image/x-icon">
+
+  <meta property="og:title" content="YOUR EXISTING HOMEPAGE TITLE">
+  <meta property="og:description" content="YOUR EXISTING SHORT DESCRIPTION">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://akeno-exe.github.io/">
+  <meta property="og:image" content="https://akeno-exe.github.io/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <style>
+    html { color-scheme: light dark; }
+    body {
+      max-width: 48rem;
+      margin: 3rem auto;
+      padding: 0 1.25rem;
+      font: 1rem/1.6 system-ui, sans-serif;
+      overflow-wrap: break-word;
+    }
+    img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <main>
+    {% capture homepage %}{% include_relative README.md %}{% endcapture %}
+    {{ homepage | markdownify }}
+  </main>
+</body>
+</html>
